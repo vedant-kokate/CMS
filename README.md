@@ -24,12 +24,7 @@ An organisation hires vehicles and staff (custodians and gunmen) from outside ve
 
 ## Team
 
-| | |
-| --- | --- |
-| [@Phoenix009](https://github.com/Phoenix009), [@mustankap](https://github.com/mustankap) | Django API, data model and the monthly report job |
-| [@RUiNtheExtinct](https://github.com/RUiNtheExtinct) | Django API and React app |
-| [@mishrakeshav](https://github.com/mishrakeshav) | React app and dashboard |
-| [@vedant-kokate](https://github.com/vedant-kokate) | React screens for **trips**, **branches** and **vehicles**: listing, adding and editing them, and connecting them to the API |
+A hackathon team project, built together with [@Phoenix009](https://github.com/Phoenix009), [@RUiNtheExtinct](https://github.com/RUiNtheExtinct), [@mishrakeshav](https://github.com/mishrakeshav) and [@mustankap](https://github.com/mustankap).
 
 This is my fork. The original repo is [Phoenix009/CMS](https://github.com/Phoenix009/CMS).
 
